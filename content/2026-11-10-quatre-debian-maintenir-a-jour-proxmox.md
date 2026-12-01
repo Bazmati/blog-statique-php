@@ -4,6 +4,8 @@ date: 2026-11-10
 description: Mon serveur héberge quatre conteneurs LXC Debian : reverse proxy, blog statique, application Symfony et PostgreSQL. Voici la méthode en trois étages que j'utilise pour les garder à jour et sauvegardés sans surveillance quotidienne.
 category: Administration système
 tags: proxmox, lxc, debian, sysadmin, securite, sauvegarde
+image: assets/article-maintenance.png
+image_alt: Illustration : robot industriel automatisant le deppot de paquet sur un convoyeur
 ---
 
 Mon serveur Proxmox fait tourner quatre conteneurs Debian : un reverse proxy nginx, le conteneur de ce blog, une application Symfony en cours de mise en production, et sa base PostgreSQL. Quatre systèmes d'exploitation à tenir à jour, ça peut vite devenir une corvée — ou pire, un truc qu'on oublie jusqu'au jour où ça explose.

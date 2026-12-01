@@ -4,6 +4,8 @@ date: 2026-11-02
 description: Le guide complet de mon générateur de blog statique en PHP pur : architecture du code, frontmatter, conversion WebP, et déploiement sur VPS, hébergement mutualisé, serveur maison ou GitHub Pages.
 category: Développement web
 tags: php, blog-statique, tutoriel, hebergement, open-source
+image: assets/article_guide.png
+image_alt: Illustration : ligne de production industriel avec de l'equipement informatique
 ---
 
 Mon générateur de blog est open source sur GitHub. Ce guide en explique le fonctionnement de bout en bout — avec des extraits de code — puis montre comment déployer le site obtenu sur quatre plateformes différentes. Si vous savez taper `php build.php`, vous savez héberger ce blog.

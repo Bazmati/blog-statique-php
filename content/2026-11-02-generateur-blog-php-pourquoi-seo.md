@@ -4,6 +4,8 @@ date: 2026-11-02
 description: Un fichier PHP, zéro dépendance, un blog complet avec sitemap, flux RSS et JSON-LD. Retour sur un choix de reconversion qui fait du bien au SEO.
 category: Développement web
 tags: php, seo, blog-statique, auto-hebergement
+image: assets/article_guide..jpg
+image_alt: Illustration : ligne de production industriel avec de l'equipement informatique
 ---
 
 Quand on se reconvertit du monde industriel vers le développement web, on apprend une chose très vite : les usines n'aiment pas les pièces uniques. Une machine avec des composants propriétaires introuvables, c'est une machine qu'on ne répare pas, qu'on remplace. En informatique, c'est pareil — sauf que le monde du web a tendance à oublier cette leçon.
