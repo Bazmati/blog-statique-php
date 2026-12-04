@@ -1,3 +1,12 @@
+---
+title: "Mon incident vzdump : quand une mise à jour écrase les secrets de prod"
+date: 2026-12-04
+category: administration-systeme
+tags: [proxmox, lxc, sauvegarde, vzdump, deploiement, securite]
+image: /assets/vzdump-incident.webp
+description: "Un déploiement de routine écrase les secrets de prod..."
+---
+
 # Mon incident vzdump : quand une mise à jour écrase les secrets de prod
 
 *Catégorie : Administration système · Tags : proxmox, lxc, sauvegarde, vzdump, deploiement, securite*
