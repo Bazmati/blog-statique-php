@@ -370,7 +370,7 @@ function layout(string $title, string $description, string $body, array $config,
     <script type="application/ld+json">$jsonld_person</script>
     $crumb_script
     <link rel="icon" href="{$root}assets/{$config['favicon']}" type="image/webp">
-    <link rel="stylesheet" href="{$root}assets/style.css">
+    <link rel="preload" href="{$root}assets/style.css" as="style" onload="this.rel='stylesheet'">
 </head>
 <body>
 <div class="wrap">
