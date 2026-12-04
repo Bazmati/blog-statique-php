@@ -1,10 +1,10 @@
 ---
-title: "Mon incident vzdump : quand une mise à jour écrase les secrets de prod"
+title: "Un Proxmox à la maison : pourquoi j'héberge moi-même plutôt que de louer"
 date: 2026-12-04
 category: administration-systeme
-tags: [proxmox, lxc, sauvegarde, vzdump, deploiement, securite]
+tags: [proxmox, lxc, auto-hebergement, debian, sysadmin]
 image: /assets/proxmox-autohebergement.webp
-description: "Un déploiement de routine écrase les secrets de prod..."
+description: "Quatre conteneurs LXC sous l'escalier plutôt qu'un VPS..."
 ---
 
 # Un Proxmox à la maison : pourquoi j'héberge moi-même plutôt que de louer
